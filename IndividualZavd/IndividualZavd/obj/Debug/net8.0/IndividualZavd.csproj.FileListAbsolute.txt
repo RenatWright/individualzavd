@@ -1,0 +1,14 @@
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\bin\Debug\net8.0\IndividualZavd.exe
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\bin\Debug\net8.0\IndividualZavd.deps.json
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\bin\Debug\net8.0\IndividualZavd.runtimeconfig.json
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\bin\Debug\net8.0\IndividualZavd.dll
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\bin\Debug\net8.0\IndividualZavd.pdb
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\IndividualZavd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\IndividualZavd.AssemblyInfoInputs.cache
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\IndividualZavd.AssemblyInfo.cs
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\IndividualZavd.csproj.CoreCompileInputs.cache
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\IndividualZavd.dll
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\refint\IndividualZavd.dll
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\IndividualZavd.pdb
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\IndividualZavd.genruntimeconfig.cache
+C:\Users\renat\source\repos\IndividualZavd\IndividualZavd\obj\Debug\net8.0\ref\IndividualZavd.dll
